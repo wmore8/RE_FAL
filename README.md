@@ -60,6 +60,18 @@ RE_FAL/
 │   ├── 3.05 Numeros caucasicos/
 │   └── 3.06 Unico impar/
 ├── 4_VueltaAtras/
+│   ├── 4.01 Torres de colores. Version 1/
+│   ├── 4.02 Torres de colores. Version 2/
+│   ├── 4.03 Torres de colores (Version 3)/
+│   ├── 4.04 Generar todas las variaciones con repeticion de un conjunto de elementos/
+│   ├── 4.05 Generar todas las variaciones sin repeticion de un conjunto de elementos/
+│   ├── 4.08 Papa Noel reparte juguetes. Version simplificada/
+│   ├── 4.09 Papa Noel reparte juguetes/
+│   ├── 4.10 Papa Noel reparte juguetes. Version sin estimacion/
+│   ├── 4.11 Compra de la semana (sin poda)/
+│   ├── 4.12 Compra de la semana (con poda)/
+│   ├── 4.13 Raton de Laboratorio/
+│   └── 4.14 El legado de Robe/
 └── Examenes/
 ```
 
@@ -145,5 +157,22 @@ RE_FAL/
 | 3.04 | Vector parcialmente ordenado | [PDF](3_DivideYVenceras/3.04%20Vector%20parcialmente%20ordenado/prob-FAL-DYV-ParcialmenteOrdenado-3.pdf) | [3_04.cpp](3_DivideYVenceras/3.04%20Vector%20parcialmente%20ordenado/3_04.cpp) | $O(n)$ | `CORRECT` |
 | 3.05 | Números caucásicos | [PDF](3_DivideYVenceras/3.05%20Numeros%20caucasicos/prob-FAL-DYV-Caucasicos-3.pdf) | [3_05.cpp](3_DivideYVenceras/3.05%20Numeros%20caucasicos/3_05.cpp) | $O(n)$ | `CORRECT` |
 | 3.06 | Unico Impar | [PDF](3_DivideYVenceras/3.06%20Unico%20impar/prob-FAL-DYV-UnicoImpar-4.pdf) | [3_06.cpp](3_DivideYVenceras/3.06%20Unico%20impar/3_06.cpp) | $O(\log n)$ | `CORRECT` |
+
+### Tema 4: Vuelta Atrás
+
+| Nº | Ejercicio | Enunciado | Solución | Complejidad | Estado |
+| :---: | :--- | :---: | :---: | :---: | :---: |
+| 4.01 | Torres de colores. Versión 1 | [PDF](4_VueltaAtras/4.01%20Torres%20de%20colores.%20Version%201/prob-FAL-VA-TorresColores1-3.pdf) | [4_01.cpp](4_VueltaAtras/4.01%20Torres%20de%20colores.%20Version%201/4_01.cpp) | $O(3^N)$ | `CORRECT` |
+| 4.02 | Torres de colores. Versión 2 | [PDF](4_VueltaAtras/4.02%20Torres%20de%20colores.%20Version%202/prob-FAL-VA-TorresColores2-3.pdf) | [4_02.cpp](4_VueltaAtras/4.02%20Torres%20de%20colores.%20Version%202/4_02.cpp) | $O(3^N)$ | `CORRECT` |
+| 4.03 | Torres de colores (Versión 3) | [PDF](4_VueltaAtras/4.03%20Torres%20de%20colores%20(Version%203)/prob-FAL-VA-TorresColores-4.pdf) | [4_03.cpp](4_VueltaAtras/4.03%20Torres%20de%20colores%20(Version%203)/4_03.cpp) | $O(3^N)$ | `CORRECT` |
+| 4.04 | Generar todas las variaciones con repetición de un conjunto de elementos | [PDF](4_VueltaAtras/4.04%20Generar%20todas%20las%20variaciones%20con%20repeticion%20de%20un%20conjunto%20de%20elementos/prob-FAL-VA-VariacionesConRepeticion-3.pdf) | [4_04.cpp](4_VueltaAtras/4.04%20Generar%20todas%20las%20variaciones%20con%20repeticion%20de%20un%20conjunto%20de%20elementos/4_04.cpp) | $O(M^N)$ | `CORRECT` |
+| 4.05 | Generar todas las variaciones sin repetición de un conjunto de elementos | [PDF](4_VueltaAtras/4.05%20Generar%20todas%20las%20variaciones%20sin%20repeticion%20de%20un%20conjunto%20de%20elementos/prob-FAL-VA-VariacionesSinRepeticion-3.pdf) | [4_05.cpp](4_VueltaAtras/4.05%20Generar%20todas%20las%20variaciones%20sin%20repeticion%20de%20un%20conjunto%20de%20elementos/4_05.cpp) | $O(M^N)$ | `CORRECT` |
+| 4.08 | Papa Noel reparte juguetes. Versión simplificada | [PDF](4_VueltaAtras/4.08%20Papa%20Noel%20reparte%20juguetes.%20Version%20simplificada/prob-FAL-VA-PapaNoelSimplificado-3.pdf) | [4_08.cpp](4_VueltaAtras/4.08%20Papa%20Noel%20reparte%20juguetes.%20Version%20simplificada/4_08.cpp) | $O(M^{2N})$ | `CORRECT` |
+| 4.09 | Papa Noel reparte juguetes | [PDF](4_VueltaAtras/4.09%20Papa%20Noel%20reparte%20juguetes/prob-FAL-VA-PapaNoel-3.pdf) | [4_09.cpp](4_VueltaAtras/4.09%20Papa%20Noel%20reparte%20juguetes/4_09.cpp) | $O(M^{2N})$ | `CORRECT` |
+| 4.10 | Papa Noel reparte juguetes. Versión sin estimación | [PDF](4_VueltaAtras/4.10%20Papa%20Noel%20reparte%20juguetes.%20Version%20sin%20estimacion/prob-FAL-VA-PapaNoelOptimizacion-3.pdf) | [4_10.cpp](4_VueltaAtras/4.10%20Papa%20Noel%20reparte%20juguetes.%20Version%20sin%20estimacion/4_10.cpp) | $O(M^N)$ | `CORRECT` |
+| 4.11 | Compra de la semana (sin poda) | [PDF](4_VueltaAtras/4.11%20Compra%20de%20la%20semana%20(sin%20poda)/prob-FAL-VA-SupermercadoSinPoda-4.pdf) | [4_11.cpp](4_VueltaAtras/4.11%20Compra%20de%20la%20semana%20(sin%20poda)/4_11.cpp) | $O(m^p)$ | `CORRECT` |
+| 4.12 | Compra de la semana (con poda) | [PDF](4_VueltaAtras/4.12%20Compra%20de%20la%20semana%20(con%20poda)/prob-FAL-VA-SupermercadoConPoda-4.pdf) | [4_12.cpp](4_VueltaAtras/4.12%20Compra%20de%20la%20semana%20(con%20poda)/4_12.cpp) | $O(m^p)$ | `CORRECT` |
+| 4.13 | Ratón de Laboratorio | [PDF](4_VueltaAtras/4.13%20Raton%20de%20Laboratorio/prob-FAL-VA-RatonLaboratorio-4.pdf) | [4_13.cpp](4_VueltaAtras/4.13%20Raton%20de%20Laboratorio/4_13.cpp) | $O(n^m)$ | `CORRECT` |
+| 4.14 | El legado de Robe | [PDF](4_VueltaAtras/4.14%20El%20legado%20de%20Robe/prob-FAL-VA-LegadoRobe-ENE26.pdf) | [4_14.cpp](4_VueltaAtras/4.14%20El%20legado%20de%20Robe/4_14.cpp) | $O(n^m)$ | `CORRECT` |
 
 ---
