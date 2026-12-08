@@ -65,13 +65,16 @@ RE_FAL/
 │   ├── 4.03 Torres de colores (Version 3)/
 │   ├── 4.04 Generar todas las variaciones con repeticion de un conjunto de elementos/
 │   ├── 4.05 Generar todas las variaciones sin repeticion de un conjunto de elementos/
+│   ├── 4.06 Noticias de Inglaterra/
+│   ├── 4.07 Caballo de ajedrez/
 │   ├── 4.08 Papa Noel reparte juguetes. Version simplificada/
 │   ├── 4.09 Papa Noel reparte juguetes/
 │   ├── 4.10 Papa Noel reparte juguetes. Version sin estimacion/
 │   ├── 4.11 Compra de la semana (sin poda)/
 │   ├── 4.12 Compra de la semana (con poda)/
 │   ├── 4.13 Raton de Laboratorio/
-│   └── 4.14 El legado de Robe/
+│   ├── 4.14 El legado de Robe/
+│   └── 4.15 Ataque al reactor de mako/
 └── Examenes/
 ```
 
@@ -167,6 +170,8 @@ RE_FAL/
 | 4.03 | Torres de colores (Versión 3) | [PDF](4_VueltaAtras/4.03%20Torres%20de%20colores%20(Version%203)/prob-FAL-VA-TorresColores-4.pdf) | [4_03.cpp](4_VueltaAtras/4.03%20Torres%20de%20colores%20(Version%203)/4_03.cpp) | $O(3^N)$ | `CORRECT` |
 | 4.04 | Generar todas las variaciones con repetición de un conjunto de elementos | [PDF](4_VueltaAtras/4.04%20Generar%20todas%20las%20variaciones%20con%20repeticion%20de%20un%20conjunto%20de%20elementos/prob-FAL-VA-VariacionesConRepeticion-3.pdf) | [4_04.cpp](4_VueltaAtras/4.04%20Generar%20todas%20las%20variaciones%20con%20repeticion%20de%20un%20conjunto%20de%20elementos/4_04.cpp) | $O(M^N)$ | `CORRECT` |
 | 4.05 | Generar todas las variaciones sin repetición de un conjunto de elementos | [PDF](4_VueltaAtras/4.05%20Generar%20todas%20las%20variaciones%20sin%20repeticion%20de%20un%20conjunto%20de%20elementos/prob-FAL-VA-VariacionesSinRepeticion-3.pdf) | [4_05.cpp](4_VueltaAtras/4.05%20Generar%20todas%20las%20variaciones%20sin%20repeticion%20de%20un%20conjunto%20de%20elementos/4_05.cpp) | $O(M^N)$ | `CORRECT` |
+| 4.06 | Noticias de Inglaterra | [PDF](4_VueltaAtras/4.06%20Noticias%20de%20Inglaterra/prob-FAL-VA-NoticiasInglaterra.pdf) | [4_06.cpp](4_VueltaAtras/4.06%20Noticias%20de%20Inglaterra/4_06.cpp) | - | `PENDIENTE` |
+| 4.07 | Caballo de ajedrez | [PDF](4_VueltaAtras/4.07%20Caballo%20de%20ajedrez/prob-FAL-VA-CaballoAjedrez.pdf) | [4_07.cpp](4_VueltaAtras/4.07%20Caballo%20de%20ajedrez/4_07.cpp) | - | `PENDIENTE` |
 | 4.08 | Papa Noel reparte juguetes. Versión simplificada | [PDF](4_VueltaAtras/4.08%20Papa%20Noel%20reparte%20juguetes.%20Version%20simplificada/prob-FAL-VA-PapaNoelSimplificado-3.pdf) | [4_08.cpp](4_VueltaAtras/4.08%20Papa%20Noel%20reparte%20juguetes.%20Version%20simplificada/4_08.cpp) | $O(M^{2N})$ | `CORRECT` |
 | 4.09 | Papa Noel reparte juguetes | [PDF](4_VueltaAtras/4.09%20Papa%20Noel%20reparte%20juguetes/prob-FAL-VA-PapaNoel-3.pdf) | [4_09.cpp](4_VueltaAtras/4.09%20Papa%20Noel%20reparte%20juguetes/4_09.cpp) | $O(M^{2N})$ | `CORRECT` |
 | 4.10 | Papa Noel reparte juguetes. Versión sin estimación | [PDF](4_VueltaAtras/4.10%20Papa%20Noel%20reparte%20juguetes.%20Version%20sin%20estimacion/prob-FAL-VA-PapaNoelOptimizacion-3.pdf) | [4_10.cpp](4_VueltaAtras/4.10%20Papa%20Noel%20reparte%20juguetes.%20Version%20sin%20estimacion/4_10.cpp) | $O(M^N)$ | `CORRECT` |
@@ -174,5 +179,6 @@ RE_FAL/
 | 4.12 | Compra de la semana (con poda) | [PDF](4_VueltaAtras/4.12%20Compra%20de%20la%20semana%20(con%20poda)/prob-FAL-VA-SupermercadoConPoda-4.pdf) | [4_12.cpp](4_VueltaAtras/4.12%20Compra%20de%20la%20semana%20(con%20poda)/4_12.cpp) | $O(m^p)$ | `CORRECT` |
 | 4.13 | Ratón de Laboratorio | [PDF](4_VueltaAtras/4.13%20Raton%20de%20Laboratorio/prob-FAL-VA-RatonLaboratorio-4.pdf) | [4_13.cpp](4_VueltaAtras/4.13%20Raton%20de%20Laboratorio/4_13.cpp) | $O(n^m)$ | `CORRECT` |
 | 4.14 | El legado de Robe | [PDF](4_VueltaAtras/4.14%20El%20legado%20de%20Robe/prob-FAL-VA-LegadoRobe-ENE26.pdf) | [4_14.cpp](4_VueltaAtras/4.14%20El%20legado%20de%20Robe/4_14.cpp) | $O(n^m)$ | `CORRECT` |
+| 4.15 | Ataque al reactor de mako | [PDF](4_VueltaAtras/4.15%20Ataque%20al%20reactor%20de%20mako/prob-FAL-VA-AtaqueReactorMako.pdf) | [4_15.cpp](4_VueltaAtras/4.15%20Ataque%20al%20reactor%20de%20mako/4_15.cpp) | - | `PENDIENTE` |
 
 ---
